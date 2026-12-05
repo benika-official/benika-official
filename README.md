@@ -6,18 +6,12 @@
 
 **Exploring technology, building ideas, and learning something new every day.**
 
-<a href="https://linkedin.com" target="_blank">
-  <img src="https://shields.io" alt="LinkedIn" />
-</a>
-<a href="https://github.com" target="_blank">
-  <img src="https://shields.io" alt="GitHub" />
-</a>
 
 </div>
 
 
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/benika-official" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
