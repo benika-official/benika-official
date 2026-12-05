@@ -27,7 +27,7 @@
 
 ## 👩‍💻 About Me
 
-I'm Benika, a BCA student at **Amrita Vishwa Vidyapeetham**, with a strong interest in Artificial Intelligence, programming and creative problem-solving.
+I'm Benika, a Final year BCA student at **Amrita Vishwa Vidyapeetham**, with a strong interest in Artificial Intelligence, programming and creative problem-solving.
 
 - 🏆 Secured **2nd Rank in my first semester with a CGPA of 9.81/10**.
 - 🤖 Interested in AI, Generative AI, LLMs and AI Agents.
