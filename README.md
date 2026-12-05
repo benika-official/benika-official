@@ -45,6 +45,8 @@ I enjoy learning new technologies and exploring how they can be used to solve re
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Rust](https://img.shields.io/badge/Rust-F7DF1E?style=for-the-badge&logo=Rust&logoColor=black)
+
 
 **AI & Agent Technologies**
 
