@@ -13,13 +13,13 @@
 
 <p align="center">
  <a href="https://github.com/benika-official">
-  <img src="https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge&logo=github&logoColor=yellow" alt="GitHub Profile"/>
+  <img src="https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
 </a>
   <a href="https://www.linkedin.com/in/benika-attri/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
  <a href="https://discord.com/users/animated_voice">
-  <img src="https://img.shields.io/badge/Discord-Connect%20with%20me-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
+  <img src="https://img.shields.io/badge/Discord-Connect%20with%20me-5865F2?style=for-the-badge&logo=discord&logoColor=blue" alt="Discord"/>
 </a>
 </p>
 
