@@ -87,13 +87,7 @@ I also enjoy exploring creative and entrepreneurial activities.
 - **Creative Design:** Created social media visuals using Canva.
 - **Communication & Problem-solving:** Enjoy collaborating, sharing ideas and finding creative solutions.
 
-## 📈 GitHub Overview
 
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=benika-official&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=benika-official&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
 
