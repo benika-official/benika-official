@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 # Hi, I'm Benika! 👋
 
@@ -6,18 +6,15 @@
 
 **Exploring technology, building ideas, and learning something new every day.**
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/benika-attri/" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/benika-official" target="_blank">
-    <img src="https://shields.io" alt="GitHub" />
-  </a>
-</div>
-
-
+<a href="https://linkedin.com" target="_blank">
+  <img src="https://shields.io" alt="LinkedIn" />
+</a>
+<a href="https://github.com" target="_blank">
+  <img src="https://shields.io" alt="GitHub" />
+</a>
 
 </div>
+
 
 ---
 
