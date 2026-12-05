@@ -6,11 +6,16 @@
 
 **Exploring technology, building ideas, and learning something new every day.**
 
+<div align="center">
+  <a href="https://www.linkedin.com/in/benika-attri/" target="_blank">
+    <img src="https://shields.io" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/benika-official" target="_blank">
+    <img src="https://shields.io" alt="GitHub" />
+  </a>
+</div>
 
 
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/benika-attri)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/benika-official)
 
 </div>
 
