@@ -92,7 +92,7 @@ An AI agent that accepts voice, text or image input and generates step-by-step i
 ### 📁 BYTE 
 **Rust | WebAssembly | Web Workers | FFmpeg**
 
-— High-Throughput Local Storage Optimizer | Rust, WebAssembly, Web Workers, FFmpeg 
+- High-Throughput Local Storage Optimizer | Rust, WebAssembly, Web Workers, FFmpeg 
 - Engineered a client-side file compression and deduplication engine using Rust compiled to WebAssembly, eliminating server uploads and ensuring 100% local data privacy.
 - Implemented SHA-256 content hashing and magic-byte file routing across 8+ formats (MP4, JPEG, PDF, DOCX), achieving an average 38% storage reduction at 85 MB/s via multi-threaded Web Workers.
 
