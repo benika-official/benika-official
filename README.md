@@ -55,6 +55,8 @@ I enjoy learning new technologies and exploring how they can be used to solve re
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8A2BE2?style=for-the-badge)
 ![Generative AI](https://img.shields.io/badge/Generative_AI-6A5ACD?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-Retrieval_Augmented_Generation-6A5ACD?style=for-the-badge)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7856FF?style=for-the-badge)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 
 **Backend & Database**
