@@ -54,7 +54,7 @@ I enjoy learning new technologies and exploring how they can be used to solve re
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8A2BE2?style=for-the-badge)
 ![Generative AI](https://img.shields.io/badge/Generative_AI-6A5ACD?style=for-the-badge)
-![RAG](https://shields.io)
+![RAG](https://img.shields.io/badge/RAG-Retrieval_Augmented_Generation-6A5ACD?style=for-the-badge)
 
 
 **Backend & Database**
