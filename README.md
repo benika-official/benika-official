@@ -2,7 +2,7 @@
 
 # Hi, I'm Benika! 👋
 
-### BCA Student | AI & GenAI Enthusiast | Aspiring Open Source Contributor
+### BCA Student | AI Enthusiast | Aspiring Open Source Contributor
 
 **Exploring technology, building ideas, and learning something new every day.**
 
